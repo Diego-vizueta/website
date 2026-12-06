@@ -31,7 +31,15 @@ export function initCore({ lenis, onMenu }) {
     ATTR_KEYS.forEach((k) => { if (attribution[k]) out['attribution_' + k] = attribution[k]; });
     return out;
   };
-  const track = (event, data) => dataLayer.push(Object.assign({ event }, attributionParams(), data || {}));
+  const track = (event, data) => {
+    dataLayer.push(Object.assign({ event }, attributionParams(), data || {}));
+    // Microsoft Clarity (cargado por GTM): evento personalizado + etiqueta de la sesión, para filtrar grabaciones
+    // por whatsapp_click, contact_form_submit, cv_click u outbound_click. Si Clarity aún no cargó, se encola.
+    window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
+    window.clarity('event', event);
+    window.clarity('set', 'accion', event);
+    if (data && data.cta_location) window.clarity('set', 'ubicacion', String(data.cta_location));
+  };
 
   /* Mensaje de WhatsApp con el origen de campaña */
   const WA_TEXT = 'Hola Diego, vi tu web diegovizueta.com y quiero conversar sobre un proyecto.';
