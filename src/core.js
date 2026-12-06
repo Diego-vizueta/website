@@ -343,5 +343,51 @@ export function initCore({ lenis, onMenu }) {
       .catch(() => {});
   }
 
+  /* =========================================================
+     13. Carrusel de fotos (#galeria): scroll nativo con snap + flechas, puntos y teclado
+     ========================================================= */
+  const gal = document.querySelector('[data-gallery]');
+  if (gal) {
+    const rail = $('.gal-track', gal);
+    const slides = $$('.gal-slide', gal);
+    const prev = $('[data-gal-prev]', gal);
+    const next = $('[data-gal-next]', gal);
+    const dotsBox = $('.gal-dots', gal);
+    const count = $('.gal-count', gal);
+    const dots = slides.map((s, i) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'gal-dot';
+      b.setAttribute('aria-label', `Foto ${i + 1} de ${slides.length}`);
+      b.addEventListener('click', () => go(i));
+      dotsBox.appendChild(b);
+      return b;
+    });
+    let cur = 0;
+    const step = () => slides[1] ? slides[1].offsetLeft - slides[0].offsetLeft : rail.clientWidth;
+    const go = (i) => {
+      const n = Math.max(0, Math.min(slides.length - 1, i));
+      rail.scrollTo({ left: slides[n].offsetLeft - slides[0].offsetLeft, behavior: reduceMotion ? 'auto' : 'smooth' });
+    };
+    const sync = () => {
+      cur = Math.round(rail.scrollLeft / step());
+      const end = rail.scrollLeft + rail.clientWidth >= rail.scrollWidth - 4;
+      if (end) cur = slides.length - 1;
+      dots.forEach((d, i) => d.setAttribute('aria-current', i === cur ? 'true' : 'false'));
+      if (count) count.textContent = `${String(cur + 1).padStart(2, '0')} / ${String(slides.length).padStart(2, '0')}`;
+      prev.disabled = rail.scrollLeft <= 4;
+      next.disabled = end;
+    };
+    prev.addEventListener('click', () => go(cur - 1));
+    next.addEventListener('click', () => go(cur + 1));
+    rail.addEventListener('scroll', () => requestAnimationFrame(sync), { passive: true });
+    rail.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight') { e.preventDefault(); go(cur + 1); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); go(cur - 1); }
+    });
+    addEventListener('resize', sync);
+    sync();
+  }
+
   return { track, setMenu };
 }

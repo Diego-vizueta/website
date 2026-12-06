@@ -406,6 +406,59 @@
       </div>
     </section>
 
+    <!-- ===================== GALERÍA: carrusel de fotos (assets/img/galeria, todas 1200x900 en 4:3) =====================
+         Scroll nativo con snap; flechas, puntos y teclado en src/core.js (sección 13). -->
+    <section class="gallery" id="galeria" aria-labelledby="galeria-title" data-gallery>
+      <div class="wrap">
+        <header class="section-head gal-head">
+          <div>
+            <p class="eyebrow">En el terreno</p>
+            <h2 id="galeria-title" data-split>Equipos y proyectos <em>en acción</em></h2>
+          </div>
+          <div class="gal-nav">
+            <span class="gal-count" aria-hidden="true">01 / 08</span>
+            <button class="gal-btn" type="button" data-gal-prev aria-label="Foto anterior"><svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#arrow-right"/></svg></button>
+            <button class="gal-btn" type="button" data-gal-next aria-label="Foto siguiente"><svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#arrow-right"/></svg></button>
+          </div>
+        </header>
+      </div>
+      <ul class="gal-track" role="list" tabindex="0" aria-label="Carrusel de fotos: usa las flechas del teclado para moverte">
+        <li class="gal-slide"><figure>
+          <div class="gal-ph"><img src="assets/img/galeria/veris-equipo-ux-transformacion-digital.webp" width="1200" height="900" alt="Diego Vizueta junto al equipo de UX/UI y transformación digital de Veris en sus oficinas" loading="lazy" decoding="async"></div>
+          <figcaption><strong>Veris</strong><span>Con el equipo de UX/UI y transformación digital que diseña la experiencia de sus pacientes.</span></figcaption>
+        </figure></li>
+        <li class="gal-slide"><figure>
+          <div class="gal-ph"><img src="assets/img/galeria/aps-prototipado-sistema.webp" width="1200" height="900" alt="Mapa del flujo de usuario y prototipo real de la aplicación web de Advanced Post Solutions" loading="lazy" decoding="async"></div>
+          <figcaption><strong>Advanced Post Solutions (APS)</strong><span>Prototipado del sistema: flujo de usuario completo de una aplicación web para EE. UU.</span></figcaption>
+        </figure></li>
+        <li class="gal-slide"><figure>
+          <div class="gal-ph"><img src="assets/img/galeria/sifizsoft-gerencia.webp" width="1200" height="900" alt="Diego Vizueta junto a la gerencia de Sifizsoft" loading="lazy" decoding="async"></div>
+          <figcaption><strong>Sifizsoft</strong><span>Junto a la gerencia, alineando diseño y producto para la banca cooperativa.</span></figcaption>
+        </figure></li>
+        <li class="gal-slide"><figure>
+          <div class="gal-ph"><img src="assets/img/galeria/saludsa-equipo-marketing.webp" width="1200" height="900" alt="Videollamada de trabajo con el equipo de marketing de Saludsa" loading="lazy" decoding="async"></div>
+          <figcaption><strong>Saludsa</strong><span>Sesión remota con el equipo de marketing para sus campañas digitales.</span></figcaption>
+        </figure></li>
+        <li class="gal-slide"><figure>
+          <div class="gal-ph"><img src="assets/img/galeria/primicias-equipo-transformacion-digital.webp" width="1200" height="900" alt="Diego Vizueta con el equipo de transformación digital de Primicias" loading="lazy" decoding="async"></div>
+          <figcaption><strong>Primicias</strong><span>Con el equipo de transformación digital, donde dirijo el diseño UX/UI.</span></figcaption>
+        </figure></li>
+        <li class="gal-slide"><figure>
+          <div class="gal-ph"><img src="assets/img/galeria/hiberus-espana-primicias.webp" width="1200" height="900" alt="Sesión remota entre el equipo de Hiberus en España y el equipo de Primicias en Ecuador" loading="lazy" decoding="async"></div>
+          <figcaption><strong>Hiberus (España) y Primicias (Ecuador)</strong><span>Dos equipos, un mismo producto: diseño y validación de soluciones a distancia.</span></figcaption>
+        </figure></li>
+        <li class="gal-slide"><figure>
+          <div class="gal-ph"><img src="assets/img/galeria/coop-chone-app-banca-movil.webp" width="1200" height="900" alt="Pantallas de la app de banca móvil de Coop Chone: código de seguridad, bienvenida y acceso con usuario, PIN o huella" loading="lazy" decoding="async"></div>
+          <figcaption><strong>Coop Chone</strong><span>Aplicativo de banca móvil: ingreso con código de seguridad, usuario, PIN o huella.</span></figcaption>
+        </figure></li>
+        <li class="gal-slide"><figure>
+          <div class="gal-ph"><img src="assets/img/galeria/loja-2026-comunicacion-politica.webp" width="1200" height="900" alt="Diego Vizueta con el equipo de campaña al Concejo de Loja 2026" loading="lazy" decoding="async"></div>
+          <figcaption><strong>Loja 2026</strong><span>Diseño, marketing y comunicación política para una candidatura al Concejo de Loja.</span></figcaption>
+        </figure></li>
+      </ul>
+      <div class="wrap"><div class="gal-dots"></div></div>
+    </section>
+
     <!-- ===================== SERVICIOS (acordeón con vista previa que sigue al cursor) ===================== -->
     <section class="services" id="servicios" aria-labelledby="servicios-title">
       <div class="wrap">
