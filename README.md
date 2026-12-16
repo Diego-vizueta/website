@@ -17,3 +17,7 @@ Sitio personal de Diego Vizueta, diseñador UX/UI y CX. Se publica con GitHub Pa
 npm install
 npm run build   # genera js/app.js
 ```
+
+## Páginas de servicios, casos y guías
+
+El contenido está en `src/pages/`. Después de editarlo, o de cambiar la cabecera o el pie en `index.html`, ejecuta `npm run pages` para regenerar las páginas y `sitemap.xml`.

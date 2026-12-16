@@ -4,7 +4,8 @@
     "description":  "diego_vizueta_contacts",
     "main":  "index.js",
     "scripts":  {
-                    "build":  "esbuild src/app.js --bundle --minify --format=iife --target=es2019 --outfile=js/app.js",
+                    "build":  "esbuild src/app.js src/pagina.js --bundle --minify --format=iife --target=es2019 --outdir=js",
+                    "pages":  "node src/build-pages.mjs",
                     "watch":  "esbuild src/app.js --bundle --format=iife --target=es2019 --outfile=js/app.js --watch"
                 },
     "repository":  {

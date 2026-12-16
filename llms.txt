@@ -19,6 +19,27 @@ Crear, Medir y Aprender: prototipos que se prueban con usuarios reales y se mejo
 - Empresas: Banco de Loja, Saludsa, Veris, Primicias, Hiberus, Sifizsoft, Intefid y otras.
 - Países: Ecuador, Colombia, Perú, México, Honduras, República Dominicana, Estados Unidos y España.
 
+## Páginas de servicio
+
+- [Diseño UX/UI](https://diegovizueta.com/diseno-ux-ui/): Servicio de diseño UX/UI en Ecuador: flujos, wireframes, prototipos e interfaces para apps y sitios web de banca, salud, medios y software.
+- [Consultoría UX/UI](https://diegovizueta.com/consultoria-ux-ui-ecuador/): Consultoría UX/UI en Ecuador: auditoría de experiencia, prioridades claras y acompañamiento a equipos de producto de banca, salud, medios y software.
+- [CX Research y UX Testing](https://diegovizueta.com/cx-research-ux-testing/): Investigación de experiencia de cliente (CX) y pruebas de usabilidad en Ecuador y Latinoamérica para validar decisiones antes de invertir en desarrollo.
+- [Diseño web](https://diegovizueta.com/diseno-web-ecuador/): Diseño y desarrollo web en Ecuador: sitios rápidos, claros y preparados para Google, con experiencia de usuario, medición y base técnica en software.
+
+## Casos de estudio
+
+- [Banco de Loja](https://diegovizueta.com/casos/banco-de-loja/): Cómo trabajé con el equipo de Banco de Loja en talleres de experiencia de cliente para diseñar una nueva banca digital. Caso de diseño UX en Ecuador.
+- [Veris](https://diegovizueta.com/casos/veris/): Prototipo UX/UI del flujo de compra de exámenes de laboratorio de Veris: menos pasos y decisiones claras. Caso de diseño UX en salud en Ecuador.
+- [Primicias](https://diegovizueta.com/casos/primicias/): Dirección del equipo de Diseño UX/UI de Primicias (Ecuador) junto a Hiberus (España). Caso de diseño UX en un medio digital de noticias.
+- [Coop Chone](https://diegovizueta.com/casos/coop-chone/): Diseño UX/UI del ingreso a la app de banca móvil de la cooperativa Coop Chone, con usuario, PIN o huella. Caso de diseño fintech en Ecuador.
+- [Advanced Post Solutions](https://diegovizueta.com/casos/aps/): Flujo de usuario y prototipo interactivo de una aplicación web de gestión para Advanced Post Solutions (APS), en Estados Unidos. Caso de UX en software.
+
+## Guías
+
+- [Cuánto cuesta el diseño UX/UI de una app bancaria en Ecuador](https://diegovizueta.com/guias/cuanto-cuesta-diseno-ux-ui-app-bancaria-ecuador/): Qué define el costo del diseño UX/UI de una app bancaria en Ecuador, cómo comparar propuestas y qué pedir antes de contratar. Guía práctica.
+- [Cómo auditar la experiencia de usuario de un e-commerce](https://diegovizueta.com/guias/como-auditar-ux-ecommerce/): Guía paso a paso para auditar la UX de una tienda en línea: qué revisar en búsqueda, producto, carrito y pago, y cómo priorizar los problemas.
+- [Diferencia entre UX, UI y CX](https://diegovizueta.com/guias/diferencia-ux-ui-cx/): Qué significan UX, UI y CX, en qué se diferencian y cuál necesita tu empresa. Explicación con un ejemplo real y una tabla comparativa.
+
 ## Enlaces
 
 - [Sitio web](https://diegovizueta.com/)

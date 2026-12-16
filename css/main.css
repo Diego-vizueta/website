@@ -1418,6 +1418,17 @@ html.has-hscroll .step-art svg { max-height: calc(100vh - var(--header-h) - 320p
   transition: background-color .3s, color .3s, transform .35s var(--ease-out);
 }
 @media (hover: hover) and (pointer: fine) { .social a:hover { background: var(--yellow); color: var(--ink); transform: translateY(-3px); } }
+.footer-nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 32px; margin-top: 56px; }
+.footer-nav p { font-weight: 650; }
+.footer-nav li { color: var(--muted-d); }
+.footer-nav a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; transition: color .25s; }
+@media (hover: hover) and (pointer: fine) { .footer-nav a:hover { color: var(--yellow); } }
+.svc-more { display: flex; flex-wrap: wrap; column-gap: 28px; }
+.svc-body > .svc-more { grid-column: 1; padding: 0 0 20px; color: var(--ink); font-size: 1rem; }
+@media (min-width: 900px) { .svc-body:has(.svc-more) > .svc-scene { grid-row: 1 / span 3; } }
+.story-body .link-arrow + .link-arrow { margin-top: 0; }
+@media (min-width: 1024px) { .main-nav a { white-space: nowrap; } }
+@media (min-width: 1024px) and (max-width: 1199px) { .main-nav ul { gap: 0; } .main-nav a { padding-inline: 9px; } }
 .footer-word {
   display: flex;
   justify-content: center;
